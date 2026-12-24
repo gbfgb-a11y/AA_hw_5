@@ -1,0 +1,12 @@
+mcp>=1.20,<2
+langchain-mcp-adapters>=0.2
+langchain-openai
+langgraph>=1.1
+langgraph-checkpoint-sqlite>=3.0
+aiosqlite
+pydantic>=2.11
+python-dotenv
+chromadb>=1.0
+sentence-transformers
+flashrank
+ipykernel
