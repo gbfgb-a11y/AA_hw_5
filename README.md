@@ -90,4 +90,4 @@ LangSmith, проєкт `mas-shop-support`.
 скриншот 3: <img width="1618" height="545" alt="image" src="https://github.com/user-attachments/assets/06842102-7b3b-446c-a2fd-238eb7c464f8" />
 
 
-
+Evals + Redteaming є в файлі mas_langgraph.ipynb, нода 9&10.
