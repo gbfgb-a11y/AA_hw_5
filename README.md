@@ -76,6 +76,27 @@ LangSmith, проєкт `mas-shop-support`.
 ## Тести без LLM
 `python guardrails.py`, `python hitl.py`, `python test_mcp_server.py`.
 
+## MCP tools description:
+## MCP Tools
+| Tool | Опис | Тип |
+|---|---|---|
+| `check_order_status(order_id)` | Повертає статус, товар, оплату та деталі замовлення | читання |
+| `search_faq(query)` | Шукає у FAQ (ChromaDB + reranker), повертає до 3 записів | читання |
+| `update_order(order_id, changes)` | Змінює окремі поля замовлення: `status`, `details`, `payed` | ризикова (HITL) |
+| `cancel_order(order_id)` | Скасовує замовлення зі статусом `pending`, кошти не повертає | ризикова (HITL) |
+| `process_refund(order_id, reason)` | Повертає кошти за оплачене замовлення і скасовує його, лише один раз | ризикова (HITL) |
+
+## MCP Resources
+| URI | Опис |
+|---|---|
+| `faq://general` | Повний FAQ магазину |
+| `policy://refund` | Правила скасування та повернення коштів |
+
+## MCP Prompts
+| Prompt | Опис |
+|---|---|
+| `support_reply(customer_name, issue_summary, tone)` | Шаблон відповіді клієнту; `tone`: `professional`, `empathetic`, `concise` |
+
 ## Traces
 1: https://smith.langchain.com/o/ab89a995-8ecb-47a9-bd88-2c5695f25c13/a/mas-shop-support/projects/p/f97194f6-54bf-4938-a311-78392c07c466?tab=0&peek=01a2a7b5-a7c7-7646-b43d-61d5b6f47d73&peeked_trace=01a2a7b5-a7c7-7646-b43d-61d5b6f47d73&start_time=2026-12-24T11%3A00%3A29.76738Z&peek_project=f97194f6-54bf-4938-a311-78392c07c466&peekedConversationId=eval-00bb0478&trace_id=01a2a7b5-a7c7-7646-b43d-61d5b6f47d73&run_id=01a2a7b5-a7c7-7646-b43d-61d5b6f47d73
 
