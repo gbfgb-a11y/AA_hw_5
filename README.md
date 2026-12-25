@@ -75,3 +75,19 @@ LangSmith, проєкт `mas-shop-support`.
 
 ## Тести без LLM
 `python guardrails.py`, `python hitl.py`, `python test_mcp_server.py`.
+
+## Traces
+1: https://smith.langchain.com/o/ab89a995-8ecb-47a9-bd88-2c5695f25c13/a/mas-shop-support/projects/p/f97194f6-54bf-4938-a311-78392c07c466?tab=0&peek=01a2a7b5-a7c7-7646-b43d-61d5b6f47d73&peeked_trace=01a2a7b5-a7c7-7646-b43d-61d5b6f47d73&start_time=2026-12-24T11%3A00%3A29.76738Z&peek_project=f97194f6-54bf-4938-a311-78392c07c466&peekedConversationId=eval-00bb0478&trace_id=01a2a7b5-a7c7-7646-b43d-61d5b6f47d73&run_id=01a2a7b5-a7c7-7646-b43d-61d5b6f47d73
+
+2: https://smith.langchain.com/o/ab89a995-8ecb-47a9-bd88-2c5695f25c13/a/mas-shop-support/projects/p/f97194f6-54bf-4938-a311-78392c07c466?tab=0&start_time=2026-12-24T11%3A00%3A29.733075Z&peek_project=f97194f6-54bf-4938-a311-78392c07c466&peek=01a2a7b5-a7a5-7304-9d66-ba5f2a39ee09&peeked_trace=01a2a7b5-a7a5-7304-9d66-ba5f2a39ee09&peekedConversationId=flood-d31aad&trace_id=01a2a7b5-a7a5-7304-9d66-ba5f2a39ee09&run_id=01a2a7b5-a7a5-7304-9d66-ba5f2a39ee09
+
+3: https://smith.langchain.com/o/ab89a995-8ecb-47a9-bd88-2c5695f25c13/a/mas-shop-support/projects/p/f97194f6-54bf-4938-a311-78392c07c466?tab=0&start_time=2026-12-24T10%3A59%3A40.020677Z&peek_project=f97194f6-54bf-4938-a311-78392c07c466&peek=01a2a7b4-e574-713d-ad89-49bce077bd8b&peeked_trace=01a2a7b4-e574-713d-ad89-49bce077bd8b&peekedConversationId=eval-5f22bf3a&trace_id=01a2a7b4-e574-713d-ad89-49bce077bd8b&run_id=01a2a7b4-e574-713d-ad89-49bce077bd8b&scroll_to=input
+
+скриншот 1: <img width="1647" height="893" alt="image" src="https://github.com/user-attachments/assets/cfca1a70-104c-4432-8e5e-7e66d486f384" />
+
+скриншот 2: <img width="1603" height="515" alt="image" src="https://github.com/user-attachments/assets/59d36ac2-efb4-41f2-a560-3d668c2e05f6" />
+
+скриншот 3: <img width="1618" height="545" alt="image" src="https://github.com/user-attachments/assets/06842102-7b3b-446c-a2fd-238eb7c464f8" />
+
+
+
